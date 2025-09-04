@@ -1,0 +1,77 @@
+/* General */
+body {
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+  }
+  
+  /* Navbar */
+  .navbar {
+    background-color: #002663;
+  }
+  .navbar .nav-link {
+    color: #fff !important;
+    font-weight: 500;
+    transition: 0.3s;
+  }
+  .navbar .nav-link:hover {
+    color: #e31837 !important;
+  }
+  .navbar-brand img {
+    height: 40px;
+  }
+  
+  /* Hero Carousel */
+  .carousel-item {
+    height: 80vh;
+    min-height: 400px;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+  }
+  .carousel-caption {
+    bottom: 20%;
+  }
+  .carousel-caption h1 {
+    font-size: 3rem;
+    font-weight: bold;
+  }
+  .btn-hdfc {
+    background-color: #e31837;
+    color: #fff;
+    padding: 12px 25px;
+    border-radius: 30px;
+    transition: all 0.3s ease-in-out;
+  }
+  .btn-hdfc:hover {
+    background-color: #c2152f;
+  }
+  
+  /* Services */
+  .services .card {
+    border: none;
+    transition: transform 0.3s ease;
+    border-radius: 15px;
+  }
+  .services .card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  }
+  .services i {
+    font-size: 3rem;
+    color: #002663;
+    margin-bottom: 15px;
+  }
+  
+  /* Footer */
+  .footer {
+    background-color: #002663;
+    color: #fff;
+    padding: 40px 0;
+  }
+  .footer a {
+    color: #fff;
+    text-decoration: none;
+  }
+  .footer a:hover {
+    color: #e31837;
+  }
+  

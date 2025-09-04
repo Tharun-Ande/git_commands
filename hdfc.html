@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HDFC Bank - Home</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Font Awesome for Icons -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+
+  <style>
+    body { font-family: 'Segoe UI', Tahoma, sans-serif; }
+
+    /* Navbar */
+    .navbar {
+      background-color: #002663; 
+    }
+    .navbar .nav-link {
+      color: #fff !important;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+    .navbar .nav-link:hover {
+      color: #e31837 !important;
+    }
+    .navbar-brand img {
+      height: 40px;
+    }
+
+    /* Hero Carousel */
+    .carousel-item {
+      height: 80vh;
+      min-height: 400px;
+      background-size: cover;
+      background-position: center;
+      position: relative;
+    }
+    .carousel-caption {
+      bottom: 20%;
+    }
+    .carousel-caption h1 {
+      font-size: 3rem;
+      font-weight: bold;
+    }
+    .btn-hdfc {
+      background-color: #e31837;
+      color: #fff;
+      padding: 12px 25px;
+      border-radius: 30px;
+      transition: all 0.3s ease-in-out;
+    }
+    .btn-hdfc:hover { background-color: #c2152f; }
+
+    /* Services */
+    .services .card {
+      border: none;
+      transition: transform 0.3s ease;
+      border-radius: 15px;
+    }
+    .services .card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    }
+    .services i {
+      font-size: 3rem;
+      color: #002663;
+      margin-bottom: 15px;
+    }
+
+    /* Footer */
+    .footer {
+      background-color: #002663;
+      color: #fff;
+      padding: 40px 0;
+    }
+    .footer a { color: #fff; text-decoration: none; }
+    .footer a:hover { color: #e31837; }
+  </style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+  <div class="container">
+    <a class="navbar-brand" href="#">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/HDFC_Bank_Logo.svg/2560px-HDFC_Bank_Logo.svg.png" alt="HDFC Bank Logo">
+    </a>
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+        <li class="nav-item"><a href="#services" class="nav-link">Services</a></li>
+        <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero Carousel -->
+<div id="heroCarousel" class="carousel slide" data-bs-ride="carousel">
+  <div class="carousel-inner">
+    <div class="carousel-item active" style="background-image:url('https://www.hdfcbank.com/content/dam/hdfcbank/images/homepage/homepage-banner1.jpg');">
+      <div class="carousel-caption text-start">
+        <h1>Welcome to HDFC Bank</h1>
+        <p>Your trusted partner in personal and business banking.</p>
+        <a href="#services" class="btn btn-hdfc">Explore Services</a>
+      </div>
+    </div>
+    <div class="carousel-item" style="background-image:url('https://www.hdfcbank.com/content/dam/hdfcbank/images/homepage/homepage-banner2.jpg');">
+      <div class="carousel-caption">
+        <h1>Smart Banking Solutions</h1>
+        <p>Save, invest, and grow with us.</p>
+        <a href="#contact" class="btn btn-hdfc">Get in Touch</a>
+      </div>
+    </div>
+    <div class="carousel-item" style="background-image:url('https://www.hdfcbank.com/content/dam/hdfcbank/images/homepage/homepage-banner3.jpg');">
+      <div class="carousel-caption text-end">
+        <h1>Secure Your Future</h1>
+        <p>Insurance and financial planning made easy.</p>
+        <a href="#services" class="btn btn-hdfc">Learn More</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- About -->
+<section id="about" class="py-5 text-center">
+  <div class="container">
+    <h2 class="fw-bold mb-4">About HDFC Bank</h2>
+    <p class="text-muted">HDFC Bank is India’s leading private sector bank with world-class banking services ranging from savings accounts, credit cards, loans, and corporate banking to wealth management and insurance. Trusted by millions, we are committed to innovation, trust, and customer-first approach.</p>
+  </div>
+</section>
+
+<!-- Services -->
+<section id="services" class="services py-5 bg-light">
+  <div class="container">
+    <h2 class="fw-bold text-center mb-5">Our Services</h2>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="card text-center p-4">
+          <i class="fas fa-user-circle"></i>
+          <h5 class="card-title">Personal Banking</h5>
+          <p>Easy and secure personal banking solutions at your fingertips.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card text-center p-4">
+          <i class="fas fa-piggy-bank"></i>
+          <h5 class="card-title">Savings Account</h5>
+          <p>Grow your money with our high-interest savings accounts.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card text-center p-4">
+          <i class="fas fa-briefcase"></i>
+          <h5 class="card-title">Corporate Banking</h5>
+          <p>Complete financial solutions for businesses of all sizes.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card text-center p-4">
+          <i class="fas fa-file-invoice-dollar"></i>
+          <h5 class="card-title">Current Account</h5>
+          <p>Custom current account solutions for professionals & businesses.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card text-center p-4">
+          <i class="fas fa-shield-alt"></i>
+          <h5 class="card-title">Insurance</h5>
+          <p>Protect your loved ones with our trusted insurance plans.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card text-center p-4">
+          <i class="fas fa-exchange-alt"></i>
+          <h5 class="card-title">Balance Transfers</h5>
+          <p>Transfer balances easily and enjoy flexible repayment options.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Contact -->
+<section id="contact" class="py-5 text-center">
+  <div class="container">
+    <h2 class="fw-bold mb-4">Contact Us</h2>
+    <p class="text-muted">Need assistance? Our team is here to help you 24/7. Visit the official site or nearest branch.</p>
+    <a href="https://www.hdfcbank.com" target="_blank" class="btn btn-hdfc">Visit Official Website</a>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer text-center">
+  <div class="container">
+    <p>&copy; 2025 HDFC Bank. All Rights Reserved.</p>
+    <div>
+      <a href="#"><i class="fab fa-facebook me-3"></i></a>
+      <a href="#"><i class="fab fa-twitter me-3"></i></a>
+      <a href="#"><i class="fab fa-linkedin"></i></a>
+    </div>
+  </div>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
